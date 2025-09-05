@@ -1,0 +1,274 @@
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammad Ahmed – Web Solutions</title>
+  <meta name="description" content="Portfolio of Muhammad Ahmed – modern, affordable websites for small businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --card:#121826;
+      --accent:#4f46e5;
+      --muted:#9aa4b2;
+      --text:#e5e7eb;
+      --ring: rgba(79,70,229,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;background:linear-gradient(180deg,#0b0f17,#0e1324 40%,#0b0f17);color:var(--text)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .wrap{max-width:1080px;margin:0 auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;background:rgba(11,15,23,.75);backdrop-filter: blur(8px);border-bottom:1px solid rgba(255,255,255,.06);z-index:10}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px}
+    .logo-badge{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#6366f1,#22d3ee);display:grid;place-items:center;box-shadow:0 8px 24px rgba(79,70,229,.35)}
+    .logo-badge svg{width:20px;height:20px;fill:white}
+    .nav a.btn{padding:10px 16px;border:1px solid rgba(255,255,255,.12);border-radius:10px}
+    .btn-primary{background:var(--accent);border:none;color:white}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:28px;padding:56px 0}
+    .hero h1{font-size:clamp(28px,4.2vw,44px);line-height:1.1;margin:0 0 14px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:20px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .section{padding:32px 0}
+    h2{font-size:clamp(22px,3vw,30px);margin:0 0 16px}
+    .muted{color:var(--muted)}
+    .tag{font-size:12px;border:1px solid rgba(255,255,255,.12);padding:6px 10px;border-radius:999px;color:#cbd5e1}
+    .service{display:flex;gap:14px}
+    .service svg{flex:0 0 28px}
+    .portfolio-card{display:flex;flex-direction:column;gap:10px}
+    .portfolio-thumb{aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:linear-gradient(135deg,rgba(79,70,229,.15),rgba(34,211,238,.15));display:grid;place-items:center}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    label{font-size:14px;color:#cbd5e1;margin-bottom:6px;display:block}
+    input,textarea{width:100%;background:#0e1422;border:1px solid rgba(255,255,255,.08);color:var(--text);padding:12px 14px;border-radius:12px;outline:none;transition:.2s}
+    input:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 4px var(--ring)}
+    textarea{min-height:120px;resize:vertical}
+    .footer{padding:24px 0;color:#94a3b8;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid rgba(255,255,255,.06)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;background:#0e1422;border:1px solid rgba(255,255,255,.08);padding:2px 8px;border-radius:6px;color:#cbd5e1}
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .about,.contact,.grid-3{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav wrap">
+    <div class="logo">
+      <span class="logo-badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg>
+      </span>
+      <span>Muhammad Ahmed</span>
+    </div>
+    <nav style="display:flex;gap:10px">
+      <a href="#services" class="btn">Services</a>
+      <a href="#portfolio" class="btn">Portfolio</a>
+      <a href="#contact" class="btn btn-primary">Get a Quote</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="chips" style="margin-bottom:10px">
+          <span class="tag">Affordable</span>
+          <span class="tag">Fast Delivery</span>
+          <span class="tag">Mobile Friendly</span>
+        </div>
+        <h1>Modern, Simple Websites for Small Businesses</h1>
+        <p class="muted">I help shops, academies, and startups get online quickly with clean, professional websites. Tell me your idea — I’ll build and launch it for you.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">Request a Website</a>
+          <a class="btn" href="https://wa.me/923004383585" target="_blank" rel="noopener">WhatsApp Me</a>
+        </div>
+      </div>
+      <div class="card" aria-label="Quick facts">
+        <div class="chips" style="margin-bottom:12px">
+          <span class="tag">1–5 Pages</span>
+          <span class="tag">SEO Ready</span>
+          <span class="tag">Support</span>
+        </div>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:10px">
+          <li class="service">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 5h16v12H4z"/><path fill="currentColor" d="M2 19h20v2H2z"/></svg>
+            <div><strong>Business Websites</strong><div class="muted">Company profile, services, and contact page.</div></div>
+          </li>
+          <li class="service">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 18c-1.1 0-2-.9-2-2V5h14v11c0 1.1-.9 2-2 2H7z"/></svg>
+            <div><strong>E‑commerce (basic)</strong><div class="muted">Product gallery with inquiry / order via WhatsApp.</div></div>
+          </li>
+          <li class="service">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18v2H3zm0 6h18v2H3zm0 6h12v2H3z"/></svg>
+            <div><strong>Landing Pages</strong><div class="muted">One‑page sites that convert visitors to customers.</div></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services & Pricing</h2>
+      <p class="muted">Transparent, fixed packages. Custom work also available.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3 style="margin:0 0 6px">Starter Site</h3>
+          <p class="muted" style="margin:0 0 10px">1–3 pages • 5–7 days</p>
+          <ul class="muted" style="margin:0 0 12px 18px">
+            <li>Responsive design</li>
+            <li>Contact form / WhatsApp CTA</li>
+            <li>Basic SEO</li>
+          </ul>
+          <a class="btn btn-primary" href="#contact">Get Started</a>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 6px">Business Bundle</h3>
+          <p class="muted" style="margin:0 0 10px">3–5 pages • 7–10 days</p>
+          <ul class="muted" style="margin:0 0 12px 18px">
+            <li>Services, About, Gallery</li>
+            <li>Google Maps & WhatsApp</li>
+            <li>Speed optimized</li>
+          </ul>
+          <a class="btn" href="#contact">Request Quote</a>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 6px">Shop Lite</h3>
+          <p class="muted" style="margin:0 0 10px">Catalog + Inquiry</p>
+          <ul class="muted" style="margin:0 0 12px 18px">
+            <li>Product gallery</li>
+            <li>Buy on WhatsApp</li>
+            <li>Admin-friendly content</li>
+          </ul>
+          <a class="btn" href="#contact">Discuss Project</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <h2>Sample Work</h2>
+      <p class="muted">A few demo projects to show the quality and style. Replace these with your client work later.</p>
+      <div class="grid-3">
+        <div class="card portfolio-card">
+          <div class="portfolio-thumb">
+            <span class="tag">Academy</span>
+          </div>
+          <strong>Kasur Coaching Academy</strong>
+          <span class="muted">Landing page with courses, timings, and contact.</span>
+          <a class="btn" href="#" onclick="alert('This is a demo placeholder. Replace link later.')">View Demo</a>
+        </div>
+        <div class="card portfolio-card">
+          <div class="portfolio-thumb">
+            <span class="tag">Store</span>
+          </div>
+          <strong>GM Traders Solar</strong>
+          <span class="muted">Product catalog with WhatsApp ordering.</span>
+          <a class="btn" href="#" onclick="alert('This is a demo placeholder. Replace link later.')">View Demo</a>
+        </div>
+        <div class="card portfolio-card">
+          <div class="portfolio-thumb">
+            <span class="tag">Business</span>
+          </div>
+          <strong>Superior Services</strong>
+          <span class="muted">Company site with services & gallery.</span>
+          <a class="btn" href="#" onclick="alert('This is a demo placeholder. Replace link later.')">View Demo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="card">
+        <h2>About Me</h2>
+        <p class="muted">I’m <strong>Muhammad Ahmed</strong>, based in Pakistan. I create clean, budget‑friendly websites for small businesses. I’ve completed ICS and collaborate with senior developers to deliver reliable and fast websites.</p>
+        <div class="chips" style="margin-top:10px">
+          <span class="tag">ICS Graduate</span>
+          <span class="tag">Web Solutions</span>
+          <span class="tag">Support Included</span>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Why Choose Me</h2>
+        <ul class="muted" style="margin:0 0 0 18px;display:grid;gap:8px">
+          <li>Simple process: share your idea, get your site fast.</li>
+          <li>Clear pricing. No surprises.</li>
+          <li>WhatsApp support after delivery.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="card">
+        <h2>Contact</h2>
+        <p class="muted">Prefer WhatsApp? Click the button below and say <em>“I want a website”</em>.</p>
+        <div class="cta" style="margin-bottom:12px">
+          <a class="btn btn-primary" href="https://wa.me/923004383585" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <button class="btn" id="copyPhone">Copy Phone</button>
+        </div>
+        <div style="display:grid;gap:6px">
+          <div><strong>Phone:</strong> <span id="phoneText">0300‑4383585</span></div>
+          <div><strong>Email:</strong> <a href="mailto:ma3709737928@gmail.com">ma3709737928@gmail.com</a></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Send a Message</h2>
+        <!--
+          This form uses Formspree (free) — replace action URL with your own endpoint after creating a form:
+          https://formspree.io/forms
+          Or set action="mailto:ma3709737928@gmail.com" for mailto fallback.
+        -->
+        <form id="contactForm" action="https://formspree.io/f/your-id" method="POST">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" placeholder="Enter your name" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="your@email.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell me about your project" required></textarea>
+
+          <button class="btn btn-primary" type="submit" style="margin-top:10px">Send</button>
+          <div id="formNote" class="muted" style="margin-top:8px">I usually reply within a few hours.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <div>© <span id="year"></span> Muhammad Ahmed — Web Solutions</div>
+    <div class="chips">
+      <span class="kbd">HTML</span>
+      <span class="kbd">CSS</span>
+      <span class="kbd">JavaScript</span>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const id=a.getAttribute('href');
+        const el=document.querySelector(id);
+        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth',block:'start'}); }
+      });
+    });
+
+    // Copy phone
+    document.getElementById('copyPhone').addEventListener('click',()=>{
+      const t=document.getElementById('phoneText').textContent.replace(/\D/g,'');
+      navigator.clipboard.writeText(t.startsWith('0')?`+92${t.slice(1)}`:t)
+        .then(()=>{ alert('Phone number copied!'); })
+        .catch(()=>{ alert('Copy failed.'); });
+    });
+
+    // Basic client-side submission guard for Formspree placeholder
+    document.getElementById('contactForm').addEventListener('submit',function(e){
+      if(this.action.includes('your-id')){
+        e.preventDefault();
+        alert('Form action not configured yet. Replace the action URL with your Formspree endpoint or use mailto.');
+      }
+    });
+  </script>
+</body>
+</html>
